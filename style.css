@@ -1,0 +1,257 @@
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #e9ecef;
+    color: #333;
+    line-height: 1.6;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Container Utama */
+.biodata-container {
+    display: flex;
+    max-width: 950px;
+    width: 100%;
+    background-color: #fff;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* --- BAGIAN KIRI (Sidebar) --- */
+.sidebar {
+    width: 35%;
+    background-color: #1a252f;
+    color: #ecf0f1;
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.profile-pic img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 3px solid #3498db;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.nama {
+    font-size: 1.6rem;
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+.tagline {
+    font-size: 0.85rem;
+    color: #bdc3c7;
+    margin-bottom: 30px;
+}
+
+.contact-info, .skills-sidebar {
+    text-align: left;
+    margin-bottom: 35px;
+}
+
+.contact-info h3, .skills-sidebar h3 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #2c3e50;
+    padding-bottom: 8px;
+    color: #3498db;
+}
+
+.contact-info ul {
+    list-style: none;
+}
+
+.contact-info li {
+    margin-bottom: 12px;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+}
+
+.contact-info i {
+    width: 25px;
+    color: #ecf0f1;
+}
+
+.contact-info a {
+    color: #ecf0f1;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    color: #3498db;
+}
+
+/* Progress Bar Keahlian */
+.skill-bar {
+    margin-bottom: 15px;
+}
+
+.skill-name {
+    font-size: 0.85rem;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.bar-bg {
+    background-color: #2c3e50;
+    height: 6px;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    background-color: #3498db;
+    height: 100%;
+}
+
+/* --- BAGIAN KANAN (Konten) --- */
+.content {
+    width: 65%;
+    padding: 40px 50px;
+}
+
+.content h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+}
+
+.content h2 i {
+    color: #3498db;
+    margin-right: 12px;
+}
+
+.content p {
+    color: #555;
+    font-size: 0.95rem;
+    text-align: justify;
+}
+
+.divider {
+    height: 1px;
+    background-color: #e0e0e0;
+    margin: 25px 0;
+}
+
+/* Tabel Pribadi */
+.tabel-biodata {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.tabel-biodata td {
+    padding: 8px 0;
+    color: #444;
+}
+
+.tabel-biodata td:first-child {
+    width: 40%;
+}
+
+/* Timeline */
+.timeline-item {
+    display: flex;
+    margin-bottom: 15px;
+}
+
+.timeline-date {
+    width: 25%;
+    font-weight: 600;
+    color: #3498db;
+    font-size: 0.9rem;
+}
+
+.timeline-content {
+    width: 75%;
+    border-left: 2px solid #e0e0e0;
+    padding-left: 20px;
+    position: relative;
+}
+
+.timeline-content::before {
+    content: '';
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: #3498db;
+    border-radius: 50%;
+    left: -6px;
+    top: 5px;
+}
+
+.timeline-content h3 {
+    font-size: 1.05rem;
+    color: #2c3e50;
+}
+
+/* Proyek */
+.pengalaman-item {
+    margin-bottom: 20px;
+}
+
+.pengalaman-item h3 {
+    font-size: 1.05rem;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+
+.btn-email {
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.btn-email:hover {
+    background-color: #2980b9;
+}
+
+/* --- RESPONSIVE UNTUK HP --- */
+@media (max-width: 768px) {
+    .biodata-container {
+        flex-direction: column;
+    }
+    .sidebar, .content {
+        width: 100%;
+    }
+    .content {
+        padding: 30px 20px;
+    }
+    .timeline-item {
+        flex-direction: column;
+    }
+    .timeline-date {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+    .timeline-content {
+        width: 100%;
+        border-left: none;
+        padding-left: 0;
+    }
+    .timeline-content::before {
+        display: none;
+    }
+}
